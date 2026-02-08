@@ -1,0 +1,7 @@
+.scroll-child {
+  height: 100%;
+  width: 100%;
+  padding: 24px;
+  background: lightgreen;
+  margin: 24px;
+}
